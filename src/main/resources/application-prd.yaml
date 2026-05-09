@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://TBD-prd-postgres:5432/fmos
+    username: TBD
+    password: TBD
+  data:
+    redis:
+      host: TBD-prd-redis
+      port: 6379
+  kafka:
+    bootstrap-servers: TBD-prd-kafka:9092
+
+fmos:
+  mqtt:
+    host: TBD-prd-mqtt
+    port: 1883
